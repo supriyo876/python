@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['Aedes', 'Anopheles', 'Culex', 'Non-mosquito']
+
+roboflow:
+  workspace: mosquitodetection-szq9w
+  project: new_mosquito_detector-atuxv
+  version: 7
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/mosquitodetection-szq9w/new_mosquito_detector-atuxv/dataset/7
